@@ -1,0 +1,157 @@
+@font-face {
+  font-family: navFont;
+  src: url(./fonts/HergonGrotesk-Bold.otf);
+}
+@font-face {
+  font-family: heroFont;
+  src: url(./fonts/HergonGrotesk-Book.otf);
+}
+@font-face {
+  font-family: lightFont;
+  src: url(./fonts/HergonGrotesk-Light.otf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+header {
+  position: fixed;
+  z-index: 5;
+  width: 100%;
+  padding: 2rem 2.5rem;
+  padding-bottom: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+header .logo {
+  width: 6.9rem;
+}
+header .logo img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+header nav {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.8em;
+}
+header nav a {
+  font-family: navFont;
+  text-decoration: none;
+  text-transform: uppercase;
+  color: black;
+}
+header nav .contact {
+  margin-left: 5rem;
+  display: flex;
+  align-items: flex-end;
+}
+header nav .contact a {
+  text-decoration: underline;
+}
+header nav .contact i {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+main {
+  width: 100%;
+  height: 400%;
+  padding: 0 2.5rem;
+}
+main .hero {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+main .hero .center {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main .hero .center p {
+  font-family: lightFont;
+  font-size: small;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+main .hero .center p span {
+  font-family: heroFont;
+  font-weight: 900;
+}
+main .hero .heading-text {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+main .hero .heading-text .left {
+  position: relative;
+  width: 100%;
+  height: -moz-fit-content;
+  height: fit-content;
+  display: flex;
+  justify-content: flex-start;
+}
+main .hero .heading-text .left h1 {
+  margin-left: 5rem;
+  margin-top: 6rem;
+  line-height: 7.5rem;
+  font-size: 10.8rem;
+  font-family: heroFont;
+  text-transform: uppercase;
+}
+main .hero .heading-text .right {
+  position: relative;
+  width: 100%;
+  height: -moz-fit-content;
+  height: fit-content;
+  display: flex;
+  justify-content: flex-end;
+}
+main .hero .heading-text .right h1 {
+  margin-right: 5rem;
+  margin-top: -1rem;
+  font-size: 10.8rem;
+  font-family: heroFont;
+  text-transform: uppercase;
+}
+main .hero .heading-text .vid {
+  position: absolute;
+  z-index: 10;
+  width: 30rem;
+  height: 18rem;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+main .hero .heading-text .vid video {
+  position: absolute;
+  z-index: 10;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+@media screen and (max-width: 786px) {
+  main .hero .center {
+    display: none;
+  }
+}
